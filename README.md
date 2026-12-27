@@ -1,10 +1,10 @@
 # Open Business School
 
-**36 free business cases and 9 editable spreadsheets** for founders and managers. Price an AI service, spot a cash shortfall or decide when to hire. Available in English and Chinese. No sign-up required.
+**36 free business cases and 9 editable spreadsheets** for founders and managers. Price an AI service, spot a cash shortfall or decide when to hire. Available in English and Chinese. No sign-up required. Got a card? [Find your case number](https://adamailiu.github.io/ai-business-decisions/#en/rounds).
 
-[**Try a three-minute case**](practice/en.md) · [Download the offline course](books/reader.zip?raw=true) · [9 spreadsheets](tools/business-tools.zip?raw=true) · [All 36 cases](en/guide/syllabus.md) · [简体中文](README.zh-CN.md)
+[**Try the two-minute pricing case**](https://adamailiu.github.io/ai-business-decisions/#en/pricing) · [Download the offline course](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip) · [9 spreadsheets](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-tools.zip) · [All 36 cases](en/guide/syllabus.md) · [简体中文](README.zh-CN.md)
 
-[![Who pays for take 241? A museum has CNY 4,800 for 60 audio tracks.](assets/en.png)](en/lessons/22.md)
+[![Who pays for take 241? A museum has CNY 4,800 for 60 audio tracks.](assets/en.png)](https://adamailiu.github.io/ai-business-decisions/#en/pricing)
 
 A teacher stops the audio guide. “Give the kids another second to unfold the paper.”
 
@@ -42,11 +42,11 @@ What if the track matched the sample? Before recording again, ask the museum’s
 
 This time the recording matches the approved sample. The museum wants a slower ending and at least six takes to choose from. Would you agree to six, seven or eight?
 
-[Quick cases · six decisions to share](practice/en.md). If a friend sent you a card, match the number and pick an option. Ask which figure changed their mind before you open the explanation. In the interactive reader, **Compare with a friend** keeps the answer hidden until you ask for it.
+[Choose a quote with a friend](https://adamailiu.github.io/ai-business-decisions/#en/pair1) · [All six quick cases](https://adamailiu.github.io/ai-business-decisions/#en/rounds). Pick a price before you open the explanation. What would make you change your mind?
 
 Try the three follow-ups on days 3, 7 and 14. The museum wants to pay only for the tracks it keeps. A client wants a discount. A payment might clear a day late. All six cases are available now.
 
-**Taking this to a team meeting?** Send one question to a colleague and compare answers before opening the explanation. Star the repo to find the cases and spreadsheets again, or bookmark this page. Use the [offline reader](books/reader.zip?raw=true) for saved choices and optional calendar files. To move your work, use **Notes → Back up progress**. Keep the backup private.
+**Taking this to a team meeting?** Send one question to a colleague and compare answers before opening the explanation. Star the repo to find the cases and spreadsheets again, or bookmark this page. Use the [offline reader](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip) for saved choices and optional calendar files. To move your work, use **Notes → Back up progress**. Keep the backup private.
 
 ## Would you renew a contract that lost money?
 
@@ -65,7 +65,7 @@ After 337 reports you have CNY 400 left. One more puts you 400 in the red. Last 
 
 The renewal exercise uses **first-case.xlsx**. Workbook 06 in the nine-workbook collection covers customer retention.
 
-Unzip the [offline course](books/reader.zip?raw=true) and open `index.html` in your browser. Choose **Pick a path** for a short sequence. You can also read every case and open the answers here on GitHub.
+Unzip the [offline course](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip) and open `index.html` in your browser. Choose **Pick a path** for a short sequence. You can also read every case and open the answers here on GitHub.
 
 ## Choose a path
 
@@ -83,10 +83,10 @@ Allow **35–50 minutes per full case**. Short on time? Start with the single de
 
 ## Downloads and teaching materials
 
-- **Study offline.** [Reader ZIP](books/reader.zip?raw=true) · Both languages, interactive exercises, spreadsheets and participant sheets. Select **Pick a path** to follow a short sequence.
-- **Teach the museum case.** The [teaching kit](huddle/teach-pricing.zip?raw=true) includes answers. Keep the [host guide](huddle/en.md) on your screen. Share only the [participant PDF](huddle/participant-en.pdf?raw=true) or [editable text](huddle/participant-en.md). After the vote, open the original pricing sheet with D7 at 241 and D8 at 0.
-- **Keep the tools.** [Browse the nine workbooks](tools/README.md) or [get all nine](tools/business-tools.zip?raw=true). Two extra practice files are available separately and inside the reader. Try the [first renewal](units/first-case.xlsx?raw=true) or the [Canadian museum quote](units/pricing-cad.xlsx?raw=true). The [currency guide](units/en.md) explains which inputs to change. Both tabs calculate independently.
-- **Print a book.** [English PDF](books/business-decisions-en.pdf?raw=true) · [中文 PDF](books/business-decisions-zh.pdf?raw=true). Both books have 213 pages and share the same page numbers. Pick a path on page 5, start the first case on page 8 or turn to page 207 for the workbooks. For a class, copy page 211 and keep the last two pages for the host.
+- **Study offline.** [Reader ZIP](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip) · Both languages, interactive exercises, spreadsheets and participant sheets. Select **Pick a path** to follow a short sequence.
+- **Teach the museum case.** The [teaching kit](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/teach-pricing.zip) includes answers. Keep the [host guide](huddle/en.md) on your screen. Share only the [participant PDF](huddle/participant-en.pdf?raw=true) or [editable text](huddle/participant-en.md). After the vote, open the original pricing sheet with D7 at 241 and D8 at 0.
+- **Keep the tools.** [Browse the nine workbooks](tools/README.md) or [get all nine](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-tools.zip). Two extra practice files are available separately and inside the reader. Try the [first renewal](units/first-case.xlsx?raw=true) or the [Canadian museum quote](units/pricing-cad.xlsx?raw=true). The [currency guide](units/en.md) explains which inputs to change. Both tabs calculate independently.
+- **Print a book.** [English PDF](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-decisions-en.pdf) · [中文 PDF](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-decisions-zh.pdf). Both books have 213 pages and share the same page numbers. Pick a path on page 5, start the first case on page 8 or turn to page 207 for the workbooks. For a class, copy page 211 and keep the last two pages for the host.
 
 **Coming back?** Open the same reader in the same browser. Progress stays on your device if local storage is available. To move your work, use **Back up progress** in Notes and restore the JSON on your other device. A Markdown note is for reading. Importing a backup replaces your current work.
 

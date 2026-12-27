@@ -1,10 +1,10 @@
 # 开源商学院
 
-**36 堂免费案例课，9 张可编辑的经营表。** 给 AI 服务报价、找出现金缺口、判断什么时候该招人。适合创业者和管理者，中英双语，无需注册。
+**36 堂免费案例课，9 张可编辑的经营表。** 给 AI 服务报价、找出现金缺口、判断什么时候该招人。适合创业者和管理者，中英双语，无需注册。 收到题图？[按题号找题](https://adamailiu.github.io/ai-business-decisions/#zh/rounds)。
 
-[**做一道三分钟练习**](practice/zh.md) · [下载离线课程](books/reader.zip?raw=true) · [9 张经营表](tools/business-tools.zip?raw=true) · [36 课目录](zh/guide/syllabus.md) · [English](README.md)
+[**在线试算两分钟**](https://adamailiu.github.io/ai-business-decisions/#zh/pricing) · [下载离线课程](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip) · [9 张经营表](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-tools.zip) · [36 课目录](zh/guide/syllabus.md) · [English](README.md)
 
-[![第 241 次合成，谁买单？展馆用 4,800 元买 60 条语音导览。](assets/zh.png)](zh/lessons/22.md)
+[![第 241 次合成，谁买单？展馆用 4,800 元买 60 条语音导览。](assets/zh.png)](https://adamailiu.github.io/ai-business-decisions/#zh/pricing)
 
 老师按下暂停键。“这儿再停一秒吧，孩子们还没把纸展开。”
 
@@ -42,11 +42,11 @@
 
 这次录音完全符合样片。馆方想把结尾放慢，还希望至少有六版可选。你会答应录六版、七版，还是八版？
 
-[六道短练习 · 适合和朋友一起做](practice/zh.md)。收到题图后，按题号找到原题。各选一个方案，听听哪个数字让对方改了主意，再展开解析。互动版选「两人一起做」，可以暂不揭晓。
+[和朋友各选一份报价](https://adamailiu.github.io/ai-business-decisions/#zh/pair1) · [全部六道练习](https://adamailiu.github.io/ai-business-decisions/#zh/rounds)。各自选好再看解析。哪个条件一变，你就会改主意？
 
 建议第 3、7、14 天各读一封回信。馆方只愿为选中的录音付钱，客户想要折扣，回款可能晚一天。六题都可以现在做。
 
-**想把这道题带到会上？** 先发题给同事，各自选好再看解析。想下次找回这套案例和表格，可以点 Star 保存仓库，也可以用浏览器收藏。打开[离线课程](books/reader.zip?raw=true)，在「六道短练习」里保存选择或下载日历文件。换设备前请到「手记」备份，含个人记录，请自己保管。
+**想把这道题带到会上？** 先发题给同事，各自选好再看解析。想下次找回这套案例和表格，可以点 Star 保存仓库，也可以用浏览器收藏。打开[离线课程](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip)，在「六道短练习」里保存选择或下载日历文件。换设备前请到「手记」备份，含个人记录，请自己保管。
 
 ## 一份亏钱的合同，还要续吗？
 
@@ -65,7 +65,7 @@
 
 第 1 课用 **first-case.xlsx**。九表包中的第 06 张另算客户留存。
 
-[下载离线课程](books/reader.zip?raw=true)，解压后用浏览器打开 `index.html`，点“按问题选课”就能走一条短路线。也可直接在 GitHub 阅读案例和展开讲评。
+[下载离线课程](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip)，解压后用浏览器打开 `index.html`，点“按问题选课”就能走一条短路线。也可直接在 GitHub 阅读案例和展开讲评。
 
 ## 带着手头的问题来学
 
@@ -83,10 +83,10 @@
 
 ## 把课程带走
 
-- **想离线练习。** [下载互动课](books/reader.zip?raw=true)，解压后打开 `index.html`。内含双语课程、互动试算、工作簿和学员讲义。点“按问题选课”可以连续学一个专题。
-- **想带团队上课。** 自己看[主持稿](huddle/zh.md)，给学员只发[单页 PDF](huddle/participant-zh.pdf?raw=true) 或[可编辑文字稿](huddle/participant-zh.md)。[教师包](huddle/teach-pricing.zip?raw=true)含答案。等大家表态后再发未改过的定价表，确认 D7＝241、D8＝0。
-- **想改数字。** [逐张选表](tools/README.md)或[打包下载 9 张表](tools/business-tools.zip?raw=true)。另附两份练习副本，[第一课续约表](units/first-case.xlsx?raw=true)和[加元定价表](units/pricing-cad.xlsx?raw=true)都能单独下载，也包含在离线课里。工作簿默认打开 English，可切换到“中文”，两页独立计算。另见[本币指南](units/zh.md)。
-- **想打印。** [中文 PDF](books/business-decisions-zh.pdf?raw=true) · [英文 PDF](books/business-decisions-en.pdf?raw=true)。两册各 213 页，同一课从同一页开始。第 5 页选路线，第 8 页上第一课，第 207 页查工具。给学员印第 211 页，最后两页留给主持人。
+- **想离线练习。** [下载互动课](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip)，解压后打开 `index.html`。内含双语课程、互动试算、工作簿和学员讲义。点“按问题选课”可以连续学一个专题。
+- **想带团队上课。** 自己看[主持稿](huddle/zh.md)，给学员只发[单页 PDF](huddle/participant-zh.pdf?raw=true) 或[可编辑文字稿](huddle/participant-zh.md)。[教师包](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/teach-pricing.zip)含答案。等大家表态后再发未改过的定价表，确认 D7＝241、D8＝0。
+- **想改数字。** [逐张选表](tools/README.md)或[打包下载 9 张表](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-tools.zip)。另附两份练习副本，[第一课续约表](units/first-case.xlsx?raw=true)和[加元定价表](units/pricing-cad.xlsx?raw=true)都能单独下载，也包含在离线课里。工作簿默认打开 English，可切换到“中文”，两页独立计算。另见[本币指南](units/zh.md)。
+- **想打印。** [中文 PDF](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-decisions-zh.pdf) · [英文 PDF](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-decisions-en.pdf)。两册各 213 页，同一课从同一页开始。第 5 页选路线，第 8 页上第一课，第 207 页查工具。给学员印第 211 页，最后两页留给主持人。
 
 **下次继续学。** 在同一个浏览器里打开同一份互动课。浏览器允许时，进度保存在本机。换设备前用“手记”里的“备份进度”导出 JSON，再去另一台设备恢复。Markdown 适合阅读，恢复进度要用 JSON。导入会替换当前记录。
 
