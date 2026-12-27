@@ -199,6 +199,26 @@ if __name__=='__main__':
                 zi.external_attr=0o100644<<16
                 z.writestr(zi,v,compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
 
+    # Social previews belong to the hosted site. Keep the downloadable reader portable.
+    site = 'https://adamailiu.github.io/ai-business-decisions/'
+    title = 'Open Business School | 36 free cases and 9 editable spreadsheets'
+    description = 'Price an AI service, spot a cash shortfall or decide when to hire. Try a case on your own or compare answers with a friend. English and Chinese.'
+    image = site + 'assets/social.png'
+    alt = 'Open Business School. Who pays for take 241? A museum has CNY 4,800 for 60 audio tracks.'
+    metadata = {
+        'og:type': 'website', 'og:site_name': 'Open Business School',
+        'og:url': site, 'og:title': title, 'og:description': description,
+        'og:image': image, 'og:image:width': '1280', 'og:image:height': '640',
+        'og:image:type': 'image/png', 'og:image:alt': alt,
+        'twitter:card': 'summary_large_image', 'twitter:title': title,
+        'twitter:description': description, 'twitter:image': image, 'twitter:image:alt': alt,
+    }
+    tags = []
+    for key, value in metadata.items():
+        attr = 'property' if key.startswith('og:') else 'name'
+        tags.append(f'<meta {attr}="{key}" content="{escape(value, quote=True)}">')
+    html = html.replace('<title>', '\n'.join(tags) + '\n<title>', 1)
+
     if '--check' in sys.argv:
         if html!=read('index.html'):raise SystemExit('Regenerate index.html with python3 build.py')
         for md in root.rglob('*.md'):
