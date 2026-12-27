@@ -1,0 +1,737 @@
+{
+  "units": [
+    [
+      "Part 1",
+      "Who pays for what?",
+      "A touring company wants to renew at the same price. After your reply, decide who gets the next trial slot."
+    ],
+    [
+      "Part 2",
+      "Can we deliver what we promised?",
+      "A rehearsal record is missing. The consultant wants another half hour. Sales just promised everything by Friday."
+    ],
+    [
+      "Part 3",
+      "What can we sell next year?",
+      "Your customer shows you an AI assistant built in-house. What would you spend money to test first next year?"
+    ],
+    [
+      "Part 4",
+      "Read the books at a flower shop",
+      "The register shows sales are up, but the driver brings back a vase. Check the route sheet to see where the growth came from."
+    ],
+    [
+      "Part 5",
+      "Which route should the florist take?",
+      "Two hotels and four shops with window displays need the same florist on Monday. He can take only one key."
+    ],
+    [
+      "Part 6",
+      "From custom work to a product",
+      "The carpenter moved a display case half a meter. How many versions of the audio guide still say “on your left”?"
+    ],
+    [
+      "Part 7",
+      "Who promised to come out to the museum?",
+      "Trace a sales pitch from the installer’s introduction to the second whistle a visitor hears on opening day."
+    ],
+    [
+      "Part 8",
+      "Three branches and a new boss",
+      "Your old department wants to borrow someone from the front desk. Who will help families choose their photos on Saturday?"
+    ],
+    [
+      "Part 9",
+      "Which jobs can AI take over?",
+      "You hit send. The wheel keeps spinning. The group’s deputy leader wants you to send the proof again. Do you?"
+    ]
+  ],
+  "plan": [
+    {
+      "id": "01",
+      "title": "Why are we losing money on our best customer?",
+      "short": "Subscription economics",
+      "goal": "Identify what the customer pays for, what costs you money and what the buyer will accept. Calculate how much work the fee covers.",
+      "task": "Reply to the buyer’s renewal request. Tell your team when to renegotiate the price.",
+      "check": "Explain the cost of one extra delivery and calculate how many distinct changes the budget covers.",
+      "worksheet": "My three sentences to the buyer ____. The buyer can pay ____. We can spend ____. Checking one change costs ____. We’ll renegotiate if the number of distinct changes exceeds ____."
+    },
+    {
+      "id": "02",
+      "title": "Same email, different jobs. Who can act on it alone?",
+      "short": "The customer’s task",
+      "goal": "Trace a recent decision to find out who uses the service, who pays and who has the final say.",
+      "task": "Draft two interview guides and leave one question open that could change your price.",
+      "check": "Give an example of two people in the same role who need different services. Why look at records from the busy season?",
+      "worksheet": "Ask the ticketing clerk to find an email about ____. Ask the stage manager to walk you through ____. Someone might pay for advice because ____. With ____ extra reviews a year, we can handle ____ distinct changes."
+    },
+    {
+      "id": "03",
+      "title": "Which trials are worth a consultant’s time?",
+      "short": "Who gets a trial?",
+      "goal": "Find out who wants a trial, who has agreed to review it and what evidence you have that anyone will pay.",
+      "task": "Divide four hours among the steps of the trial. Decide when to give the consultant the remaining time back.",
+      "check": "Estimate how many trials you’ll need to win a given number of deals. Explain how using deal value could throw off staffing plans.",
+      "worksheet": "Allow ____ hours to check ____. ____ approves the remaining ____ hours. If the reviewer changes, we can verify only ____. To estimate next year’s trials I use ____ as my denominator."
+    },
+    {
+      "id": "04",
+      "title": "A hundred registrations. Should we run it again?",
+      "short": "A hundred sign-ups",
+      "goal": "Follow each registration through to the work the buyer requested. Find where the team overstated conversion rates.",
+      "task": "Decide what to spend on another event and how to assess the difference it makes.",
+      "check": "Say what you counted, how long you tracked it and how you estimated what would have happened without the event.",
+      "worksheet": "Companies registered after removing duplicates ____. New assignments confirmed ____. Count through day ____. ____ might have bought anyway. Budget for the next event ____. Comparison group ____."
+    },
+    {
+      "id": "05",
+      "title": "Our top rep landed a big order. Why isn’t the delivery team celebrating?",
+      "short": "The cost of saying yes",
+      "goal": "Work out how many consultant hours a special request would take and which commitments you’d have to move.",
+      "task": "Write two sentences, one for each customer. What delivery date can you promise?",
+      "check": "Compare only feasible options and explain who bears the cost of rescheduling.",
+      "worksheet": "Deliver ____ on Friday and ____ next week. The customer must confirm ____. Rushing would cost us ____. Compared with the best feasible alternative, we’d keep ____ more or less. Revisions cover ____."
+    },
+    {
+      "id": "06",
+      "title": "A job now takes 18 hours instead of 40. How many more can we take on next year?",
+      "short": "Capacity limits",
+      "goal": "Check how total staff hours, expert availability, paying customers and deadlines limit deliveries.",
+      "task": "Schedule next month’s work across four weeks. Reserve time for two consultants to handle revisions.",
+      "check": "Why might an order be late even when the team has hours to spare? Allow time for revisions.",
+      "worksheet": "Each job needs ____ total hours including ____ expert hours. Monthly ceiling ____. Book ____, ____, ____ and ____ in weeks one through four. For rework contact ____ first. We can move ____."
+    },
+    {
+      "id": "07",
+      "title": "Expert review costs the most. Where can we cut back?",
+      "short": "The missing record",
+      "goal": "Trace a hard-to-detect error back to the step that introduced it.",
+      "task": "Write review instructions an assistant can follow when evidence is unclear.",
+      "check": "Explain why sampling only delivered files can’t uncover the missing record.",
+      "worksheet": "Records required ____. Found ____. Ask about ____. The first omission occurred at ____. ____ compares ____. Pause if ____ until ____."
+    },
+    {
+      "id": "08",
+      "title": "They opened every brief. Why didn’t they renew?",
+      "short": "Usage and renewals",
+      "goal": "Check what customers did with the briefs and track renewals among the accounts due this month.",
+      "task": "Give the theater a two-sentence case for renewing. Then reconcile the four contracts up for renewal.",
+      "check": "Show how many customers renewed, how much of the original fees you kept, how much business you added and which decisions are still open.",
+      "worksheet": "The customer originally planned ____. After reading the brief, they changed ____. We still can’t establish ____. Accounts up for renewal ____. Pending ____. Retention by customer count, original fees and fees including expansion ____."
+    },
+    {
+      "id": "09",
+      "title": "We signed more contracts. Why will cash be tight next month?",
+      "short": "The lowest balance",
+      "goal": "Use contract milestones to forecast when money will come in and go out. Find the lowest balance.",
+      "task": "Circle the day cash gets tightest. Ask the buyer for one change in the payment schedule.",
+      "check": "Identify the lowest balance, funding gap and latest acceptable payment date.",
+      "worksheet": "For the progress payment to arrive by ____, we first need ____. Lowest projected balance ____. If payment is late, the balance hits its low on ____. Protecting the reserve requires ____ more. ____ must arrange it by ____."
+    },
+    {
+      "id": "10",
+      "title": "One opening. Do we hire a sales rep, a consultant or neither?",
+      "short": "One new hire",
+      "goal": "Check demand and the cost of coaching before choosing which skill to add.",
+      "task": "Write a hiring request that spells out when you’d withdraw it.",
+      "check": "Explain who would spend time training the new hire and when you’ll reconsider the decision.",
+      "worksheet": "Without hiring, we can deliver ____ orders in three months. If we hire, we’ll deliver ____ each month. First-month coaching displaces ____. Net gain ____. Withdraw the request if ____ hasn’t happened by ____."
+    },
+    {
+      "id": "11",
+      "title": "Everyone hit their target. Why did the contract lose money?",
+      "short": "When everyone hits their target",
+      "goal": "Check whether rewards encourage behavior the team wants to avoid.",
+      "task": "Rewrite one bonus rule. Explain how someone could challenge a payout in an unusual case.",
+      "check": "What happens to someone’s bonus if they split one order into two? What if they report and correct a mistake on their own?",
+      "worksheet": "One extra delivery earns the employee ____ and costs the company ____. The old rule encourages ____. New rule ____. Test one split order and one voluntary correction ____. ____ reviews appeals."
+    },
+    {
+      "id": "12",
+      "title": "If customers can write their own briefs next year, what do we sell?",
+      "short": "What can we still sell?",
+      "goal": "Compare what customers can build with what you can fund and reasonably promise.",
+      "task": "Draft a one-page plan and hear from five reviewers before committing the first payment.",
+      "check": "Explain what would make you withhold the next payment and which objection you set aside.",
+      "worksheet": "Customers can already ____. Our evidence that they’d pay is ____. Choose ____ and give up ____. Approve ____ now, capped at ____. Stop if ____. On day 100, use ____ to decide what’s next."
+    },
+    {
+      "id": "13",
+      "title": "Sales are up. How much business did we keep?",
+      "short": "Existing subscribers",
+      "goal": "Track how new subscriptions, upgrades, downgrades and cancellations change monthly subscription sales.",
+      "task": "Separate subscriptions from setup fees and prepayments. Reconcile the opening and closing monthly totals.",
+      "check": "Show how each change affects the closing total and explain which orders you left out.",
+      "worksheet": "Circle new subscriptions, cancellations and cutbacks on the route sheet. Existing customers kept CNY ____ in monthly service and added CNY ____ in upgrades. If the restaurant buys independently, move ____ to ____."
+    },
+    {
+      "id": "14",
+      "title": "Both teams say they’re making money. Who pays the rent?",
+      "short": "Rent and overhead",
+      "goal": "Identify which bills you can avoid by closing one operation and which shared costs you’ll still pay.",
+      "task": "Allocate rent by order count and by table hours. Calculate the change in cash if you close one operation.",
+      "check": "Explain why changing the rent split could reverse the rankings without changing your recommendation.",
+      "worksheet": "Split rent by orders, then by table hours. If we close ____ tomorrow, next month’s payments fall by ____ and we give up ____. At lease renewal I’ll ask ____."
+    },
+    {
+      "id": "15",
+      "title": "The owner wants to sign 20 new stores. The rep expects 14. Who’s wrong?",
+      "short": "Targets and forecasts",
+      "goal": "Distinguish a target, a quota and a forecast. Put sales channels, lead times and capacity on one sheet.",
+      "task": "For each of three scenarios, work out how many stores you need to visit and how many person-months those visits will take.",
+      "check": "Give the earliest start date for each channel and identify the first week you run out of time.",
+      "worksheet": "My target is ____ stores. I currently expect ____. For service to start this quarter, I have to meet referred buyers by week ____ and direct prospects by week ____. In the slowest scenario, I’m short of time in ____."
+    },
+    {
+      "id": "16",
+      "title": "How big a discount should we offer for early payment?",
+      "short": "Prepayment discounts",
+      "goal": "Work out how a late payment, a required cash reserve and a discount each affect the deal.",
+      "task": "Compare a discount for full prepayment, milestone payments and a smaller first batch.",
+      "check": "For each option, show when money comes in and goes out, what the terms cost, what could go wrong and when you’d walk away.",
+      "worksheet": "For full prepayment, my lowest price is ____. Cash first runs short on ____. To get the milestone payment, I need ____ to sign off by ____. If that falls through, I’d ____."
+    },
+    {
+      "id": "17",
+      "title": "Everyone sees a market. Where’s customer number 100?",
+      "short": "Customer number 100",
+      "goal": "Estimate demand from the buyers you can reach, the ways you can reach them and how often they buy.",
+      "task": "Estimate how many stores you’ll serve, how many deliveries you’ll make and what you’ll bill in the first year.",
+      "check": "Find duplicates on the lists and flag stores the driver can’t reach on schedule.",
+      "worksheet": "To count buyers from a list of addresses, I need to remove ____. Both lists include ____. Each group starts service in ____. In the busiest week at year-end, we have no room for ____."
+    },
+    {
+      "id": "18",
+      "title": "Did we lose to a competitor or to the status quo?",
+      "short": "Why buyers walked away",
+      "goal": "Compare what buyers did after choosing you, hiring a competitor or putting off the purchase. Use the same definitions for all three groups.",
+      "task": "Ask all three groups the same question. What evidence would prompt you to change your quote?",
+      "check": "Give two possible meanings of “too expensive” and say whose side of the story you’re still missing.",
+      "worksheet": "Ask all three groups ____. “Too expensive” might also mean ____. I’ll change the price if I see ____. I haven’t yet heard from ____."
+    },
+    {
+      "id": "19",
+      "title": "The florist can take only one key",
+      "short": "Choosing a market",
+      "goal": "Compare how well each market fits the studio, who else competes there, how soon you’ll learn from a trial and what failure would cost.",
+      "task": "Set conditions for trying each market and decide which key to return.",
+      "check": "Identify which classes you’d postpone and what would make you reconsider the job you turned down.",
+      "worksheet": "I’d try ____ and put ____ on hold. Both jobs need ____. I’ll wait until ____. If ____ by then, I’ll give ____ back to the original crew."
+    },
+    {
+      "id": "20",
+      "title": "How can we close next year’s sales gap?",
+      "short": "The gap to target",
+      "goal": "Separate changes in existing sales from potential new orders. Check what each team needs from the others.",
+      "task": "For each proposed sale, spell out what has to happen first and who will verify it.",
+      "check": "Count each buyer once. Show the remaining gap and three things you’ll put on hold.",
+      "worksheet": "At our current pace we can deliver ____. We could recover ____ in lost business and add ____ in new sales. We’ve counted ____ twice. That leaves us ____ short. This month I’d put these three things on hold ____."
+    },
+    {
+      "id": "21",
+      "title": "When should a custom job become a product?",
+      "short": "Custom work or product?",
+      "goal": "Identify the work that different museums have in common and the requests that need special handling.",
+      "task": "Choose one feature to build. Specify which settings users can change and which requests you’d quote separately.",
+      "check": "Recalculate the first quarter’s time savings once you know how the fourth museum uses its signs.",
+      "worksheet": "All three museums need ____. Curators can adjust ____ themselves. I’d charge separately for ____. If the fourth museum switches to ____, we’d need at least ____ exhibits to break even."
+    },
+    {
+      "id": "22",
+      "title": "Should we charge by the seat, the take or the approved track?",
+      "short": "What to bill for",
+      "goal": "Compare direct costs for light and heavy users. Find out which charges buyers would accept and which they’d dispute.",
+      "task": "Quote the same exhibit two ways. List requests for tone samples separately from corrections to studio errors.",
+      "check": "Make sure the curator can verify your calculations against the log. Explain who pays if it takes dozens of extra tries.",
+      "worksheet": "For the small exhibit, charge by ____ for a total of ____. For the large one, charge by ____ for ____. Under A, CNY 4,800 covers ____ takes if every take is billable. To fix a studio mispronunciation, the museum’s bill ____ and Earshot spends another ____."
+    },
+    {
+      "id": "23",
+      "title": "The demo went perfectly. Why did the attendant go back to paper?",
+      "short": "Adoption on the job",
+      "goal": "Watch the work from start to finish. Check the model’s output, whether staff use the tool and what visitors hear.",
+      "task": "Give two crews the same tasks. Hide who produced each result and keep a record of unfinished attempts.",
+      "check": "Show where one method was faster, where you can’t compare the two and which error could jeopardize opening day.",
+      "worksheet": "We tested ____ tasks. Both methods passed ____. Our comparison left out ____. Before retiring the old method, I’ll check ____ at the display case."
+    },
+    {
+      "id": "24",
+      "title": "The first museum was a success. Who can take on the second?",
+      "short": "A second person takes over",
+      "goal": "Distinguish one-time help from an expert, skills a colleague can learn and materials you can’t reuse.",
+      "task": "Ask a colleague who missed the first exhibit to take over. Have them record when they first felt the need to call for help.",
+      "check": "Specify what the new lead can deliver alone, when to stop and how much time to allow for player setup.",
+      "worksheet": "The new lead completed ____ independently, sought confirmation on ____ and needed the original producer’s help with ____. The critical oversight was ____. Today he can handle ____. If ____ happens, hand the job back to ____."
+    },
+    {
+      "id": "25",
+      "title": "What does a customer say when they recommend you?",
+      "short": "What buyers repeat",
+      "goal": "Find out what buyers think you’re offering and how it compares with what they do today.",
+      "task": "Rewrite one promise. Ask a user, a buyer and someone who sends you business to explain it to a colleague.",
+      "check": "Show the evidence behind each claim. Drop any promise of a result you haven’t tested.",
+      "worksheet": "I promise ____ based on ____. The user told a colleague ____. Purchasing assumed ____. I’ll change the words ____ and ask ____ to try again."
+    },
+    {
+      "id": "26",
+      "title": "Self-service, direct sales or a partner? Who needs an on-site visit?",
+      "short": "Routes to market",
+      "goal": "Compare sales channels for orders of different sizes and complexity. Count what it costs to win and serve each buyer.",
+      "task": "Plan the same exhibition two ways. Name who sells, who visits and who pays.",
+      "check": "Include commissions and the cost of unsuccessful bids. Explain how you’d handle two claims for the same referral.",
+      "worksheet": "With four prospects and one sale, ____ works better. With two sales, ____. For an existing account, my proposal for the referral and playback fees is ____."
+    },
+    {
+      "id": "27",
+      "title": "Who can still say no to a big order?",
+      "short": "Who can say no?",
+      "goal": "Identify who controls the budget, uses the recordings, can block a step, approves each use and signs the order.",
+      "task": "Agree on a schedule with the museum for the next few days. Keep the other booking open with your regular customer.",
+      "check": "Identify who can authorize a particular use of a recording, block a card swap or release the production slot. Give a deadline for each.",
+      "worksheet": "____ wants to move ahead. ____ can put it on hold over ____. We’ll reserve ____. Without ____ by ____, we’ll switch to ____."
+    },
+    {
+      "id": "28",
+      "title": "Who keeps the promises the sales team made?",
+      "short": "Handoffs and renewals",
+      "goal": "Find the point where a promise went missing as work moved through seven roles.",
+      "task": "Trace the extra whistle back through the instructions each of the seven people received.",
+      "check": "Identify one broken promise. Who will fix it, by when, and how will you verify the result?",
+      "worksheet": "Across the seven roles, I found these records ____. When ____ handed the work to ____, ____ went missing. ____ will check with the buyer by ____."
+    },
+    {
+      "id": "29",
+      "title": "From running a department to running the business",
+      "short": "A manager’s authority",
+      "goal": "Decide what you can change yourself. Distinguish a staff shortage from a missed handoff or a scheduling conflict.",
+      "task": "Tell the three branch managers which decisions you’ll take over. Ask three people why a proof arrived late.",
+      "check": "Explain what you can decide now, where you need agreement and what has to stop today.",
+      "worksheet": "My old department wants ____. The three accounts show ____. I can change ____ myself. I need agreement from ____ on ____. Stop if ____."
+    },
+    {
+      "id": "30",
+      "title": "The strategy is set. Who moves first on Monday?",
+      "short": "Working backward",
+      "goal": "Work out which tasks the annual target requires, what has to happen first and whose time to reserve.",
+      "task": "Plan the first Tuesday down to who checks the attendance list and when.",
+      "check": "Identify the first warning that you may miss the deadline and name the person who can suspend bookings.",
+      "worksheet": "By 8 p.m. the leader needs ____. The latest start is ____. I’d book ____. On Monday ask ____ to check ____. If it’s still incomplete by ____, stop."
+    },
+    {
+      "id": "31",
+      "title": "How do we get past status updates and make a decision?",
+      "short": "Decisions in meetings",
+      "goal": "Start with the previous decision, check what changed and coach the person involved.",
+      "task": "Chair a meeting where people disagree. Record the decision and the strongest objection.",
+      "check": "Use the original criteria next time. Distinguish a flawed decision from a missed step.",
+      "worksheet": "We promised ____ and delivered ____. We departed from the plan because ____. Our rule overlooked ____. The objection was ____. Next time we’ll check ____ first."
+    },
+    {
+      "id": "32",
+      "title": "How do you teach a whole team what one expert knows?",
+      "short": "The cost of training",
+      "goal": "Identify what the expert notices, which decisions the role permits and what it costs to train someone else.",
+      "task": "Teach a trainee using two lists that call for opposite decisions. Have the trainee teach a colleague.",
+      "check": "Give the trainee an unfamiliar list. See what they can handle independently and when they’d call the reviewer.",
+      "worksheet": "The samples differed in ____. On the first try the trainee missed ____. The instructor spent ____ hours and the two trainees spent ____ hours between them. For now I’ll delegate only ____."
+    },
+    {
+      "id": "33",
+      "title": "When does AI need permission to act?",
+      "short": "Permission to act",
+      "goal": "Decide who can act based on the cost of a mistake and how easily you could undo it.",
+      "task": "Write instructions for the front desk. Distinguish who approves a delivery from who actually sends the proof.",
+      "check": "Specify the next step if the recipient changes, approval expires or the screen freezes.",
+      "worksheet": "AI may read ____ and draft ____. ____ approves. If the recipient or version changes, ____. Without a receipt, check ____ first. ____ takes over."
+    },
+    {
+      "id": "34",
+      "title": "Which AI pilot earns another month?",
+      "short": "Expanding a pilot",
+      "goal": "Compare quality, actual use, rework and cost per completed job.",
+      "task": "Choose one pilot to keep within budget and explain why you’d put the other on hold.",
+      "check": "Explain what a high score concealed. Run the numbers again at half the volume.",
+      "worksheet": "Pause ____ because ____. Time spent on the other task fell from ____ minutes to ____. After the fee, the estimated net value of the time saved is ____. At half the volume I’d ____."
+    },
+    {
+      "id": "35",
+      "title": "How do you use AI and still make your own call?",
+      "short": "Managers and AI",
+      "goal": "Write down your decision before asking AI to challenge your evidence and identify assumptions that could change the outcome.",
+      "task": "Save your first decision, the assistant’s objection, your calculations and your final reply to the manager.",
+      "check": "Find an unsupported assumption and decide whether it could change your choice.",
+      "worksheet": "I first chose ____. AI argued ____. The unsupported assumption was ____. After checking ____, the difference came to ____. I choose ____."
+    },
+    {
+      "id": "36",
+      "title": "On day 100, how will you know you picked the right business?",
+      "short": "The 100-day defense",
+      "goal": "Reassess the competition, your offer, finances, staffing and risk when payment terms change.",
+      "task": "Defend your annual plan against five objections. Schedule reviews through day 100.",
+      "check": "Check that you can fund each order and schedule each review. State which objection changed your decision.",
+      "worksheet": "Invest ____ first and give up ____. On days 10, 30, 60 and 100 we’ll check ____, ____, ____ and ____. Stop if ____. Of the five reviewers, ____ changed my choice."
+    }
+  ],
+  "questions": [
+    [
+      "The client will pay CNY 360,000 a year. You want to keep 20% after direct costs. Service, full briefs and delivery cost CNY 234,000. With no extra reviews or development, how many distinct changes can you check at CNY 300 each?",
+      [
+        "120",
+        "180",
+        "240"
+      ],
+      1,
+      "The CNY 288,000 cost ceiling leaves CNY 54,000. At CNY 300 each, that covers 180 changes. One check can support more than one delivery."
+    ],
+    [
+      "You have CNY 54,000 for checks and follow-up reviews. Checking each of 150 changes costs CNY 300. How many follow-up reviews can you afford at CNY 500 each?",
+      [
+        "18",
+        "27",
+        "36"
+      ],
+      0,
+      "Checking the changes costs CNY 45,000. The remaining CNY 9,000 buys eighteen reviews. The earlier limit of 36 assumed only 120 changes."
+    ],
+    [
+      "You won four of twenty qualified deals. Those four were worth CNY 800,000 out of a possible 2 million. If you keep winning the same share of deals and half the prospects need a trial, how many trials should you budget for to win six deals?",
+      [
+        "8",
+        "12",
+        "15"
+      ],
+      2,
+      "At a 20% win rate by count, you’d need thirty opportunities and fifteen trials. The 40% win rate by value can’t tell you how many deals you’ll win."
+    ],
+    [
+      "A workshop costs CNY 12,000. Three companies sign. Assume two would have bought anyway. Each additional buyer leaves CNY 8,000. How does running the workshop compare with skipping it?",
+      [
+        "CNY 12,000 ahead",
+        "CNY 4,000 behind",
+        "CNY 4,000 ahead"
+      ],
+      1,
+      "One extra buyer gives 8,000 − 12,000 = −4,000. Whether the other two would have bought anyway is the hardest assumption to verify."
+    ],
+    [
+      "A rush order earns an extra CNY 8,000, but moving an existing order costs you a CNY 12,000 discount. You could also split the delivery. Both schedules work and cost the same to carry out. How much more do you keep if you split the delivery?",
+      [
+        "CNY 4,000",
+        "CNY 8,000",
+        "CNY 12,000"
+      ],
+      0,
+      "Give up CNY 8,000 and avoid a CNY 12,000 discount, netting CNY 4,000 more. Check that the buyer accepts separate deliveries first."
+    ],
+    [
+      "You have 50 hours of expert time each week for four weeks. A job needs 9.5 of those hours, all in the same week. At least six orders come in every week and the rest of the team can keep up. How many orders can you fill this month?",
+      [
+        "21",
+        "24",
+        "20"
+      ],
+      2,
+      "Five jobs a week gives you twenty. Add all the hours together before rounding down and you’ll count one job you can’t schedule."
+    ],
+    [
+      "New evidence confirms E was a qualifying cart rehearsal in Hall 7. A, B, E and G now qualify. The assistant still delivers only A and G, both correct. What’s recall?",
+      [
+        "100%",
+        "50%",
+        "About 67%"
+      ],
+      1,
+      "The assistant found two of the four required records. Checking only the two you received measures precision. Recall also accounts for what was missing."
+    ],
+    [
+      "Four contracts worth CNY 500,000 are up for renewal. In thousands of yuan, A goes from 200 to 320, B from 150 to 120 and Stonebridge from 100 to 80. C declines to renew a contract worth 50. How much of the original 500,000 did we retain if we exclude upgrades?",
+      [
+        "CNY 400,000",
+        "CNY 520,000",
+        "CNY 440,000"
+      ],
+      0,
+      "Cap each at its prior fee. In thousands, 200 + 120 + 0 + 80 = 400. With expansion it’s 520. Three of four accounts stay."
+    ],
+    [
+      "A payment delay puts your projected balance on the 24th at minus CNY 5,200. If you collect CNY 20,000 more up front and spend an extra CNY 5,000, can you keep CNY 10,000 in reserve?",
+      [
+        "Exactly enough",
+        "CNY 4,800 spare",
+        "CNY 200 short"
+      ],
+      2,
+      "−5,200 + 20,000 − 5,000 = CNY 9,800, CNY 200 below reserve."
+    ],
+    [
+      "Existing payroll stays fixed. Each extra delivery adds CNY 47,000. A rep costs CNY 90,000 over three months. How many additional deliveries must the rep bring in to cover that cost?",
+      [
+        "1",
+        "2",
+        "3"
+      ],
+      1,
+      "Two extra deliveries add CNY 94,000. Exclude buyers who’d have come anyway and jobs you can’t schedule or deliver."
+    ],
+    [
+      "The annual fee is fixed. One extra brief costs CNY 800. The touring team still earns CNY 20 per delivery because it hasn’t hit the bonus cap. Other bonuses stay the same. How does that brief affect what you keep on this account?",
+      [
+        "Down CNY 820",
+        "Down CNY 800",
+        "Down CNY 20"
+      ],
+      0,
+      "Count both production and the bonus. If another paid order gets displaced, assess that cost separately."
+    ],
+    [
+      "Regular orders rise to 18 this month. Each takes 9.5 hours of expert time. You have 200 hours, set aside 12 for rework and cancel the demo. Can you still fit in a 24-hour trial?",
+      [
+        "Yes, five hours left",
+        "Exactly",
+        "No, at least seven hours short"
+      ],
+      2,
+      "200 − 18 × 9.5 − 12 = 17. We’re seven hours short for the month. Moving work between weeks can’t solve that."
+    ],
+    [
+      "Five existing buyers pay a total of CNY 8,000 a month. One cancels a CNY 1,400 subscription and another cuts spending by CNY 600. You counted CNY 1,200 as a hotel upgrade. Now you learn the restaurant chose its own supplier and the hotel just handled payment. At month-end, how much do the original five pay per month?",
+      [
+        "CNY 7,200",
+        "CNY 6,000",
+        "CNY 8,400"
+      ],
+      1,
+      "8,000 − 1,400 − 600 = CNY 6,000. The restaurant’s CNY 1,200 goes under new buyers. Reassigning it leaves total route sales unchanged."
+    ],
+    [
+      "Moving to a smaller space saves CNY 5,600 a month for six months. The move costs CNY 2,400 and the only work you’d give up is on-site installations. Those jobs contribute CNY 5,100 in each of five ordinary months. The estimate for the sixth month drops from CNY 7,000 to CNY 5,500. How does moving compare with staying?",
+      [
+        "CNY 1,300 less",
+        "CNY 600 more",
+        "CNY 200 more"
+      ],
+      2,
+      "After moving costs, the CNY 33,600 rent savings come to CNY 31,200. You’d give up 5 × 5,100 + 5,500 = CNY 31,000 from installations. Moving puts you CNY 200 ahead."
+    ],
+    [
+      "You can start service at two new stores a week in a 12-week quarter. Existing customers have separate slots. Stores you approach directly can start in week five. Referrals could originally start in week three, but the first referral meeting has moved to week two. Referred buyers need two weeks after that meeting to get started. If enough buyers can wait for a slot, how many stores can start this quarter?",
+      [
+        "18 stores",
+        "20 stores",
+        "16 stores"
+      ],
+      0,
+      "The earliest referral starts in week four. Weeks four through twelve give nine weeks at two starts each, or eighteen. Unused early slots can’t move to the end of the quarter."
+    ],
+    [
+      "A ten-store installation lists for CNY 30,000 and costs CNY 21,000 in direct expenses. You must keep 20% of the actual selling price. The buyer now asks for 10% off for full prepayment instead of 15%. Would you still keep enough?",
+      [
+        "No, CNY 600 short",
+        "Yes, CNY 600 above the minimum",
+        "Exactly at the minimum"
+      ],
+      1,
+      "Collect CNY 27,000 and keep CNY 6,000. You need 20% of the discounted price, or CNY 5,400. You have CNY 600 to spare. Using the list price would make it look exact."
+    ],
+    [
+      "Each month from January through October, you meet ten store owners through referrals. Exactly three sign up at CNY 1,200 a month and stay through December. Service now starts two months after the introduction instead of the following month. How much can you bill this year?",
+      [
+        "CNY 234,000",
+        "CNY 216,000",
+        "CNY 198,000"
+      ],
+      2,
+      "Ten groups start from March through December. The first gets ten months of service and the last gets one. That’s 55 months across the groups. At three stores per group, you have 165 store-months at CNY 1,200, or CNY 198,000."
+    ],
+    [
+      "You quoted the same package to eighteen stores. Within 45 days, six chose you, four chose competitors and eight appeared to have hired nobody. You learn that one store in the last group hired a competitor on day 40. What share of all quotes did you win in that period?",
+      [
+        "6 ÷ 18",
+        "6 ÷ 11",
+        "7 ÷ 18"
+      ],
+      0,
+      "The number of quotes and your wins both stay the same, so the answer is 6 ÷ 18. The buyer count rises from ten to eleven only if you limit the calculation to stores that hired someone."
+    ],
+    [
+      "If every buyer signs, the hotels contribute CNY 2,400 after direct costs and setup, but you have to postpone three classes. Window displays contribute CNY 2,000 on the same basis and cost you two classes. Each class now contributes CNY 500 this quarter instead of CNY 300. After accounting for the postponed classes, which job comes out ahead?",
+      [
+        "Hotels by CNY 100",
+        "Windows by CNY 100",
+        "A tie"
+      ],
+      1,
+      "Hotels leave 2,400 − 1,500 = CNY 900. Windows leave 2,000 − 1,000 = CNY 1,000. The extra class you’d give up for the hotels is worth CNY 500, more than their original CNY 400 advantage."
+    ],
+    [
+      "The studio’s target is CNY 360,000. After removing duplicates and resolving scheduling conflicts, the plan totals CNY 338,400, including five new stores. You have one weekly stop left. A sixth store can start in early June instead of April and pay CNY 1,200 a month through December. If all the other orders come through, how far short are you?",
+      [
+        "CNY 10,800",
+        "CNY 21,600",
+        "CNY 13,200"
+      ],
+      2,
+      "June through December adds seven months, or CNY 8,400. Subtract that from the original CNY 21,600 gap to get CNY 13,200."
+    ],
+    [
+      "All five exhibits can use the new spreadsheet. Each now takes four hours instead of eleven. Building the sheet takes 24 hours. First-quarter maintenance rises from six hours to thirteen. How does the spreadsheet affect total hours in the first quarter?",
+      [
+        "Save five hours",
+        "Spend two extra hours",
+        "Save eleven hours"
+      ],
+      1,
+      "Five exhibits save 5 × 7 = 35 hours. Setup and maintenance take 37 hours. You spend two extra hours."
+    ],
+    [
+      "Earshot produces 180 takes at a cost of CNY 10 each, spends CNY 600 on setup and finishes 60 approved tracks at CNY 30 each. It charges CNY 900 plus CNY 22 per billable take. If free corrections for studio mistakes rise from thirty to forty of those takes, how much does Earshot keep after direct costs?",
+      [
+        "CNY 180 left",
+        "Break even",
+        "CNY 220 short"
+      ],
+      2,
+      "Bill for 140 takes. Including setup, the museum pays CNY 3,980. Free corrections still cost Earshot money. Direct costs remain CNY 4,200, leaving a CNY 220 shortfall."
+    ],
+    [
+      "The old method passed four of six routine tasks. The new method had three passes, one rejection, one abandoned attempt and one disputed result. If the disputed task passes on review, how do the pass rates compare across all six?",
+      [
+        "Both 4 ÷ 6",
+        "New 4 ÷ 5, old 4 ÷ 6",
+        "The new method passed one more"
+      ],
+      0,
+      "Only the disputed task changes. The rejection and abandonment still count, so both denominators are six. Equal scores don’t mean both passed the same four tasks."
+    ],
+    [
+      "To work alone, the new lead must get seven of eight tasks right without help, finish within six hours and catch every critical error before release. He finishes in five hours and fifty minutes. He gets seven right. On the eighth, he signs off on a recording linked to the wrong display case. A reviewer catches it. What should you schedule next?",
+      [
+        "Seven passed. Send him alone.",
+        "Practice matching recordings to displays, then retest on new tasks.",
+        "Just add the reviewer’s extra time."
+      ],
+      1,
+      "The new lead approved a recording for the wrong case. That alone rules out a solo assignment even though he met the requirements for time and number of tasks."
+    ],
+    [
+      "Earshot’s remote package used to include only a version list. On-site checks were separate. The new quote adds one on-site playback check on changeover night. Which description matches it?",
+      [
+        "One visit on changeover night. Arrange further visits separately.",
+        "Someone comes every night of the exhibition.",
+        "We can take one person off the night shift after the changeover."
+      ],
+      0,
+      "The quote covers one visit. Nightly visits would take extra staff time. Before cutting a shift, find out who would take over the attendant’s work."
+    ],
+    [
+      "An installer introduces you to four museums. Checking each sample costs CNY 75. Two museums pay CNY 4,800 apiece. Production costs CNY 3,600 per order. If the installer’s share of payments rises from 15% to 20%, how much do you keep across all four prospects?",
+      [
+        "CNY 660",
+        "CNY 330",
+        "CNY 180"
+      ],
+      2,
+      "The installer gets CNY 960 per order. Two sales leave 2 × CNY 240. Subtract CNY 300 for four sample checks to get CNY 180."
+    ],
+    [
+      "Three galleries pay CNY 13,800 in total. Production costs CNY 3,600 per gallery. Each visit adds CNY 420. We planned two visits because the center gallery staff could check playback themselves. Now all three need visits. How much extra must we charge to match another job that would leave CNY 2,100 in the same slot?",
+      [
+        "CNY 60",
+        "CNY 360",
+        "CNY 420"
+      ],
+      1,
+      "With three visits, 13,800 − 10,800 − 1,260 = CNY 1,740. With two visits, we were CNY 60 ahead. An extra CNY 360 brings us even."
+    ],
+    [
+      "The center gallery attendant will start playback at the case. Earshot will check the timing of the whistle and first sentence remotely. The receipt says only “Listened to file.” A remote producer replies, “I’ll take it at 7 tonight and report the result.” What do we know?",
+      [
+        "Someone accepted the assignment. Playback still needs verification.",
+        "The on-site check passed.",
+        "The museum agreed to buy the next tour."
+      ],
+      0,
+      "We have a name and a time. The playback result and version still need checking. The next purchase is a separate decision."
+    ],
+    [
+      "Slow Shutter Studios promises a proof by 8 p.m. Review takes one hour. The reviewer was scheduled to work on event photos until 7:30, but the receptionist can take over for the last 40 minutes. The group photos and roster are ready at 6:30. No travel is needed. What’s the earliest delivery time?",
+      [
+        "7:30 p.m.",
+        "7:50 p.m.",
+        "8:10 p.m."
+      ],
+      1,
+      "The reviewer is free at 6:50. One hour later it’s 7:50. The files were ready before the reviewer was."
+    ],
+    [
+      "The reviewer can start at 6:30 p.m. and needs an hour. The only authorized recipient can’t check the proof after boarding the bus. Departure has moved up from 7:30 to 7:10. The files are ready by 6:15. Would starting the shoot half an hour earlier get the proof to the leader before departure?",
+      [
+        "No. Review ends at 7:30 at the earliest.",
+        "Yes. Review can finish at 7.",
+        "Yes. They can make 7:15."
+      ],
+      0,
+      "An earlier shoot can’t free the reviewer any sooner. Renegotiate review time or how the leader receives the proof."
+    ],
+    [
+      "On another shoot, the designated leader needs access to the proof by 8 p.m. The link went out at 7:54. The leader replied at 8:12. A reliable new record shows that the leader opened the correct approved proof at 7:58. How should you record the job?",
+      [
+        "Still late",
+        "Pending verification",
+        "On time, with the opening time added"
+      ],
+      2,
+      "The promise concerned access. The leader opened the proof at 7:58. A later reply doesn’t change that."
+    ],
+    [
+      "A reviewer used to handle four sessions alone, spending an hour on each. Training now takes two hours for preparation and feedback. Trainees practice independently without the reviewer. Rechecking their work takes 45 minutes per session instead of 30. How much more time does the reviewer spend than when working alone?",
+      [
+        "One hour",
+        "Three hours",
+        "Five hours"
+      ],
+      0,
+      "Four follow-up reviews take three hours. Preparation and feedback bring the total to five. Working alone took four, so the reviewer spends one extra hour."
+    ],
+    [
+      "Approval to send a proof expires after ten minutes. The recipient, image, message and purpose stay the same. The delivery was scheduled for eight minutes after approval. Now it’s scheduled for twelve minutes after approval. Nobody has tried to send it yet. What do you do?",
+      [
+        "Use the original approval.",
+        "Check the current contents and get fresh approval.",
+        "Send from a different device."
+      ],
+      1,
+      "The recipient hasn’t changed, but the approval expired. Obtain fresh approval before sending."
+    ],
+    [
+      "Manual scheduling takes 15 minutes per job at CNY 2 per minute. For 20 jobs, staff spend four minutes checking each draft. Two drafts need ten extra minutes each, and three take another 15 minutes each to redo from scratch. Maintenance takes 40 minutes. If the monthly fee falls from CNY 300 to CNY 200, how does the cost of the pilot compare with manual scheduling, including staff time?",
+      [
+        "CNY 70 more",
+        "CNY 100 less",
+        "CNY 30 less"
+      ],
+      2,
+      "40 + 80 + 20 + 45 = 185 minutes, worth CNY 370. The total is CNY 570 with the fee, compared with CNY 600 for manual scheduling. The difference includes the value of staff time."
+    ],
+    [
+      "Three families will book only if you open Saturday. Each session leaves CNY 450 after ordinary costs. The concert would leave CNY 1,250. Only the one-time cleaning charge for the dog changes, from CNY 120 to CNY 80. Which option leaves more?",
+      [
+        "Families by CNY 20",
+        "Concert by CNY 20",
+        "A tie"
+      ],
+      0,
+      "The families leave CNY 1,350 less CNY 80, or CNY 1,270. That’s CNY 20 more than the concert."
+    ],
+    [
+      "The studio starts with CNY 8,000 and spends CNY 1,600. Nine groups booking directly each pay CNY 300 up front. Every group costs the studio CNY 600 before final payments arrive. Referred groups pay no deposit. If the minimum cash balance rises from CNY 1,800 to CNY 2,000 and we keep all nine direct bookings, how many referrals can we take?",
+      [
+        "One",
+        "Two",
+        "Three"
+      ],
+      1,
+      "Nine direct groups tie up CNY 2,700. After setup and the CNY 2,000 minimum, CNY 1,700 remains available. At CNY 600 each, we can carry two referrals."
+    ]
+  ]
+}

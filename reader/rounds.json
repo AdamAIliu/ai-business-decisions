@@ -1,0 +1,230 @@
+[
+  {
+    "lesson": "22",
+    "correct": 1,
+    "en": {
+      "title": "One ending, how many takes?",
+      "prompt": "The museum’s audio guide matches the approved sample. A teacher wants a slower ending and at least six takes to choose from. The museum’s editor can spend CNY 150 on this change. Each take costs CNY 10 to generate. Editing adds CNY 35 to the job. Your studio needs to keep at least CNY 40 after direct costs. Which quote works even if the teacher uses every take?",
+      "choices": [
+        "CNY 120 for up to six takes",
+        "CNY 150 for up to seven takes",
+        "CNY 150 for up to eight takes"
+      ],
+      "why": [
+        "Six takes meet the teacher’s request. At CNY 120 you’d keep just 25. You’d need to charge at least 135.",
+        "The teacher gets an extra option. Even if you record all seven takes, you keep CNY 45.",
+        "The eighth take brings costs to CNY 115. You’d keep 35, five short of your target."
+      ],
+      "math": "Of the CNY 150, set aside 35 for editing and 40 for the studio. That leaves 75 for takes at 10 each. Seven is the limit.",
+      "twist": "If the editor can approve CNY 155, you can offer eight takes and still keep 40. Get the extra five approved before recording the eighth.",
+      "line": "We can give you seven takes of the slower ending for CNY 150. Would you like to approve that, or go up to eight for 155?"
+    },
+    "zh": {
+      "title": "一句结尾，能给老师几版？",
+      "prompt": "展馆的语音导览和审定样片完全一致。老师想把结尾放慢，至少要合成六版供她挑选。馆方编辑有 150 元预算。工坊要花一次剪辑费 35 元，每合成一版再花 10 元。扣掉这些直接成本，工坊至少要留 40 元。即使老师用完所有次数，哪份报价仍能满足双方要求？",
+      "choices": [
+        "120 元，最多合成六版",
+        "150 元，最多合成七版",
+        "150 元，最多合成八版"
+      ],
+      "why": [
+        "六版够老师挑了。可收 120 元只剩 25 元，至少得报 135 元。",
+        "老师多了一版可选。七版全做完，工坊还能留 45 元。",
+        "做完第八版，成本到了 115 元。工坊只剩 35 元，差了 5 元。"
+      ],
+      "math": "150 元里先扣掉 35 元剪辑费，再留出 40 元。余下 75 元，每版 10 元，最多做七版。",
+      "twist": "如果编辑能批到 155 元，做八版还能留 40 元。先让编辑确认多出的 5 元，再做第八版。",
+      "line": "结尾放慢，150 元可以做七版供您挑选。您看就按七版来，还是把预算加到 155 元，做八版？"
+    }
+  },
+  {
+    "lesson": "01",
+    "correct": 2,
+    "en": {
+      "title": "How much for the next brief?",
+      "prompt": "North Shore Touring will renew at CNY 270,000 for 220 tour briefs a year. It may order up to 100 more. Its annual budget is CNY 360,000. Service costs you CNY 30,000 a year plus CNY 800 per brief, including extras. You need to keep at least 20% of the total bill after those costs, however many briefs the client orders. What do you charge per extra brief?",
+      "choices": [
+        "CNY 800",
+        "CNY 1,000",
+        "CNY 900"
+      ],
+      "why": [
+        "At 100 extras you’d keep CNY 64,000 on a bill of 350,000. You need 70,000. Charging at cost eats into your percentage.",
+        "You’d keep 20% on each extra brief. But the client’s bill could reach CNY 370,000, which is 10,000 over budget.",
+        "At 100 extras the bill reaches CNY 360,000 and you keep 74,000. With fewer extras, you keep a higher percentage."
+      ],
+      "math": "At 320 briefs, costs are CNY 30,000 + 320 × 800 = 286,000. Divide by 0.80 for the minimum bill of 357,500. Above the base fee, that’s at least 875 per extra brief. The buyer can pay up to 900 each.",
+      "twist": "What if the client needs 103 extras? Costs rise to CNY 288,400. The buyer’s ceiling lets you spend only 288,000. No price per brief can close that gap.",
+      "line": "The annual fee covers 220 briefs. You can order up to 100 more at CNY 900 each. We’ll check with you before starting any work beyond that."
+    },
+    "zh": {
+      "title": "多要一份简报，收多少钱？",
+      "prompt": "北岸演出公司愿意用 27 万元续约一年，含 220 份巡演简报，另可按份加购，最多加 100 份。北岸全年预算 36 万元。制作社每年服务成本 3 万元，每份简报再花 800 元，加购的也一样。无论北岸订多少份，扣掉这些成本，制作社都要留住全年账单金额的至少 20%。加购单价怎么定？",
+      "choices": [
+        "每份 800 元",
+        "每份 1,000 元",
+        "每份 900 元"
+      ],
+      "why": [
+        "加满 100 份，账单 35 万元，制作社能留 6.4 万元，目标是 7 万元。按成本价加购，全年能留下的比例就低了。",
+        "每加一份都能留下 20%。可一年账单最高会到 37 万元，超出北岸预算 1 万元。",
+        "加满 100 份，账单正好 36 万元，制作社还能留 7.4 万元。加购越少，留下的比例越高。"
+      ],
+      "math": "320 份成本为 30,000＋320 × 800＝286,000 元。除以 0.80，全年至少要收 357,500 元。扣掉 27 万元年费，100 份加购平均每份至少收 875 元。北岸每份最多出 900 元。",
+      "twist": "要是改成最多加 103 份呢？成本会到 288,400 元。按北岸的预算，制作社最多只能花 288,000 元。光调加购单价，已经谈不拢了。",
+      "line": "年费含 220 份简报，您还可以按每份 900 元加购，最多加 100 份。超过这个量，我们会先和您确认，再安排制作。"
+    }
+  },
+  {
+    "lesson": "09",
+    "correct": 0,
+    "en": {
+      "title": "Can the crew get paid at nine?",
+      "prompt": "You start Friday with CNY 18,000 in the bank. The stage crew is due CNY 20,000 at 9 a.m. You must keep CNY 5,000 in reserve at all times. A client paying CNY 30,000 at noon can send part early. It would clear at 8 a.m., less a CNY 120 bank fee. No other cash moves. What’s the smallest amount to ask the client to send early?",
+      "choices": [
+        "CNY 7,120",
+        "CNY 2,120",
+        "CNY 7,000"
+      ],
+      "why": [
+        "You receive CNY 7,000 after the fee. Pay the crew and the full 5,000 reserve is still there.",
+        "You receive enough to pay the crew, but that empties the account until noon.",
+        "The bank credits CNY 6,880. After you pay the crew, you’re 120 short of the reserve."
+      ],
+      "math": "The crew and the reserve together require CNY 25,000. You have 18,000, so you need another 7,000 after fees. Ask for 7,000 + 120.",
+      "twist": "If the money can’t clear until 9:05, even the full CNY 30,000 arrives too late. If the crew agrees in advance to a 12:15 payment, you can skip the early transfer and save the fee.",
+      "line": "Could you arrange for CNY 7,120 of Friday’s payment to reach us by 8 a.m. and send the remaining 22,880 at noon?"
+    },
+    "zh": {
+      "title": "早上九点，能给舞台团队结账吗？",
+      "prompt": "周五一早，账上有 18,000 元。上午九点要付舞台团队 20,000 元，账上随时得留 5,000 元备用。客户中午要付你 30,000 元，可以提前付一部分。银行从提前汇来的钱里扣 120 元手续费。没有其他收支。假定早上八点汇出就到账，你至少要请客户提前汇多少？",
+      "choices": [
+        "7,120 元",
+        "2,120 元",
+        "7,000 元"
+      ],
+      "why": [
+        "扣掉手续费，实收 7,000 元。付完舞台团队，账上正好还有 5,000 元备用。",
+        "到账的钱刚够补上给舞台团队的缺口。付完款到中午，账户就空了。",
+        "银行实际入账 6,880 元。给舞台团队结完账，备用金还差 120 元。"
+      ],
+      "math": "要付 20,000 元，还得留 5,000 元，扣掉已有的 18,000 元，需要净到账 7,000 元。请客户汇款时还得加上 120 元手续费。",
+      "twist": "如果九点零五分才能到账，哪怕 30,000 元全汇来也晚了。要是能事先和舞台团队谈妥改到中午十二点一刻付款，就能等客户正常打款，省下手续费。",
+      "line": "周五的款项，能否请您先汇 7,120 元，确保早上八点到账，剩下的 22,880 元照常在中午付？"
+    }
+  },
+  {
+    "lesson": "22",
+    "correct": 2,
+    "en": {
+      "title": "Who pays for the unused tracks?",
+      "prompt": "“Could you price this by the number of tracks we keep?” asks the museum. You’ll produce ten audio tracks at a total cost of CNY 420. The museum will keep six to ten and can spend up to CNY 700. You need at least CNY 100 left after costs. Which quote works for any number they keep in that range?",
+      "choices": [
+        "CNY 70 per track kept",
+        "CNY 220 plus 50 per track kept",
+        "CNY 250 plus 45 per track kept"
+      ],
+      "why": [
+        "At six tracks the museum pays CNY 420. That covers production and leaves nothing over.",
+        "Six tracks bring in the CNY 520 you need. Ten would cost the museum 720, which exceeds its budget by 20.",
+        "At six tracks you keep CNY 100. At ten the museum pays exactly 700."
+      ],
+      "math": "The smallest bill must cover 420 + 100 = CNY 520. The largest can be 700. That leaves 180 for the four extra tracks, or 45 each.",
+      "twist": "If the museum might keep only five, the same range has to cover five extra tracks. A CNY 340 base fee plus 36 per track kept still gives you bills of 520 to 700.",
+      "line": "We’ll produce ten tracks for a base fee of CNY 250, then charge CNY 45 for each of the six to ten tracks you keep."
+    },
+    "zh": {
+      "title": "没选中的录音，谁出钱？",
+      "prompt": "馆方来信：“能按最后选用的条数付费吗？”工坊要做十条语音导览，总成本 420 元。馆方会选用六到十条，预算最多 700 元。工坊扣掉成本至少得留 100 元。无论馆方选几条，哪份报价都能满足双方要求？",
+      "choices": [
+        "每选用一条收 70 元",
+        "基础费 220 元，每选用一条再收 50 元",
+        "基础费 250 元，每选用一条再收 45 元"
+      ],
+      "why": [
+        "只选六条，馆方付 420 元。刚好够付制作成本，一元也留不下。",
+        "选六条能收到所需的 520 元。全选就要收 720 元，超出预算 20 元。",
+        "选六条，工坊能留 100 元。全选，馆方正好付 700 元。"
+      ],
+      "math": "最低要收 420＋100＝520 元，最高能收 700 元。多选四条，账单最多能加 180 元，平均每条 45 元。",
+      "twist": "要是馆方可能只选五条呢？多选五条也只能加收 180 元。改成基础费 340 元、每选用一条加收 36 元，账单仍在 520 到 700 元之间。",
+      "line": "十条录音我们都会做，基础费 250 元，您从中选用六到十条，每选用一条再付 45 元。"
+    }
+  },
+  {
+    "lesson": "01",
+    "correct": 0,
+    "en": {
+      "title": "When should the discount start?",
+      "prompt": "North Shore Touring asks, “If we renew and combine venue briefs in pairs, can you pass the savings on to us?” Two separate briefs cost you CNY 800 each. A combined brief costs 1,000. Switching formats costs 9,000 upfront. The client expects 30 to 60 pairs this year. Which discount passes on exactly what you save at any volume in that range?",
+      "choices": [
+        "CNY 600 per pair from pair 16",
+        "CNY 450 per pair from the start",
+        "CNY 300 per pair from the start"
+      ],
+      "why": [
+        "The first 15 pairs pay for the switch. From pair 16 onward, you can give the client the full CNY 600 you save each time.",
+        "This works at 60 pairs. At 30 you’d give back CNY 13,500 after saving only 9,000.",
+        "This works at 30 pairs. At 60 you’d give back CNY 18,000 and keep 9,000 of the savings."
+      ],
+      "math": "Each pair saves 2 × 800 − 1,000 = CNY 600. It takes 9,000 ÷ 600 = 15 pairs to recover the setup cost.",
+      "twist": "If the format stays the same next year, the setup bill is gone. The discount can start with the first pair.",
+      "line": "The first 15 pairs cover the change in format. Starting with the 16th, we’ll credit CNY 600 for every pair we combine this year."
+    },
+    "zh": {
+      "title": "合并简报，从第几对开始减钱？",
+      "prompt": "北岸演出公司问：“续约后，两个场馆的简报合成一份，省下来的钱能都给我们抵扣吗？”分开做，每份成本 800 元。合起来做，每对成本 1,000 元。换版式还要先花 9,000 元。北岸预计今年能合并 30 到 60 对。无论实际合并多少对，哪种抵扣办法能把净节省额如数让给北岸？",
+      "choices": [
+        "从第 16 对起，每对抵 600 元",
+        "从第 1 对起，每对抵 450 元",
+        "从第 1 对起，每对抵 300 元"
+      ],
+      "why": [
+        "前 15 对刚好收回改版费。从第 16 对起，每对省下的 600 元都能抵给北岸。",
+        "合并 60 对时正好。只合并 30 对，净省 9,000 元，却要抵 13,500 元。",
+        "合并 30 对时正好。合并 60 对，只抵了 18,000 元，制作社还留着省下的 9,000 元。"
+      ],
+      "math": "每对省 2 × 800－1,000＝600 元。要收回改版费，需要合并 9,000 ÷ 600＝15 对。",
+      "twist": "明年要是沿用这套版式，改版费不用再付，可以从第一对开始抵扣。",
+      "line": "前 15 对省下的钱刚好够付改版费。今年从第 16 对开始，每合并一对，我们就在账单里抵扣 600 元。"
+    }
+  },
+  {
+    "lesson": "09",
+    "correct": 1,
+    "en": {
+      "title": "What if Monday slips to Tuesday?",
+      "prompt": "“Can we pay next week?” asks a client who owes CNY 30,000. You’re CNY 7,000 short for Friday’s stage crew payment. Borrowing the shortfall costs CNY 90 per calendar day, counting Friday but excluding the day the funds clear. For 1% off the full invoice, the client will pay before Friday’s deadline. Which costs less if payment would otherwise clear Monday? What about Tuesday?",
+      "choices": [
+        "Borrow for either date",
+        "Loan for Monday, 1% for Tuesday",
+        "Offer 1% off for either date"
+      ],
+      "why": [
+        "Borrowing until Tuesday costs CNY 360. A discount would cost 60 less.",
+        "The loan saves CNY 30 if the money arrives Monday. The discount saves 60 if it would arrive Tuesday.",
+        "For a Monday payment, the loan costs CNY 270. Giving up 300 would cost you an extra 30."
+      ],
+      "math": "The discount costs 1% of the full CNY 30,000, or 300. Borrowing through Sunday costs 3 × 90 = 270. Add Monday and it costs 4 × 90 = 360.",
+      "twist": "If the lender waives weekend charges, the loan costs CNY 90 for Monday or 180 for Tuesday. Borrowing wins on either date.",
+      "line": "Can you confirm the funds will clear on Monday? If Tuesday looks more likely, we can offer 1% off if the money reaches us before Friday’s crew payment."
+    },
+    "zh": {
+      "title": "周一到账拖到周二，还借钱吗？",
+      "prompt": "客户欠款 30,000 元，来信问：“能下周再付吗？”周五要给舞台团队结账，你还差 7,000 元。借这笔钱每天花 90 元，周末照算，从周五算起，到账当天不计费。要是整张账单让利 1%，客户就愿意在周五给舞台团队结账前付款。预计周一或周二到账，分别怎么选更省钱？",
+      "choices": [
+        "两种情况都借钱",
+        "周一到账就借钱，周二到账就打折",
+        "两种情况都打折"
+      ],
+      "why": [
+        "借到周二要花 360 元。打折能少花 60 元。",
+        "周一能到账，借钱省 30 元。若要等到周二，打折省 60 元。",
+        "周一到账，借钱只花 270 元。让利 300 元会多花 30 元。"
+      ],
+      "math": "让利按整张账单算，30,000 × 1%＝300 元。周五到周日借三天，花 3 × 90＝270 元。再算上周一，花 4 × 90＝360 元。",
+      "twist": "如果周末免收费用，周一到账只花 90 元，周二到账也只花 180 元。两种情况都借钱更省。",
+      "line": "款项能确定在周一到账吗？如果要等到周二，想请您考虑在周五我们给舞台团队结账前付款，我们可以让利 1%。"
+    }
+  }
+]

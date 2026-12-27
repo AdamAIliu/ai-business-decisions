@@ -1,0 +1,148 @@
+[
+  {
+    "file": "01-ai-pricing.xlsx",
+    "lessons": [
+      "22",
+      "01",
+      "21"
+    ],
+    "zh": [
+      "AI 产品定价",
+      "第 241 次合成，谁买单？同一份订单，按次数和按验收成品各报一次价。"
+    ],
+    "en": [
+      "AI pricing",
+      "Who pays for take 241? Compare a fee per take with a fee per approved track."
+    ]
+  },
+  {
+    "file": "02-unit-economics.xlsx",
+    "lessons": [
+      "01",
+      "14",
+      "16"
+    ],
+    "zh": [
+      "商业模式盈利测算",
+      "订单增加时，先碰到盈亏平衡点，还是先用完工时？"
+    ],
+    "en": [
+      "Unit economics",
+      "Will you run out of hours before you break even?"
+    ]
+  },
+  {
+    "file": "03-market-size.xlsx",
+    "lessons": [
+      "17",
+      "19",
+      "20"
+    ],
+    "zh": [
+      "市场规模估算",
+      "每月能服务多少家门店？算算今年总共能挣多少服务费。"
+    ],
+    "en": [
+      "Market sizing",
+      "How many shops can you serve each month? Add up the fees you can earn this year."
+    ]
+  },
+  {
+    "file": "04-sales-funnel.xlsx",
+    "lessons": [
+      "03",
+      "04",
+      "15"
+    ],
+    "zh": [
+      "销售漏斗反推",
+      "从签约额反推每一轮需要多少人、多少次试做和几周时间。"
+    ],
+    "en": [
+      "Sales funnel",
+      "How many buyers, trials and weeks do you need to hit your sales target?"
+    ]
+  },
+  {
+    "file": "05-cash-calendar.xlsx",
+    "lessons": [
+      "09",
+      "16",
+      "36"
+    ],
+    "zh": [
+      "现金流模拟",
+      "把进度款推迟到下月，哪天第一次缺钱？差多少？"
+    ],
+    "en": [
+      "Cash calendar",
+      "A payment slips into May. When will you first run short of cash, and by how much?"
+    ]
+  },
+  {
+    "file": "06-renewals.xlsx",
+    "lessons": [
+      "08",
+      "13",
+      "28"
+    ],
+    "zh": [
+      "客户续约分析",
+      "这批到期客户里，谁续了、谁没续、谁还没决定？"
+    ],
+    "en": [
+      "Renewals",
+      "Of the buyers up for renewal, who signed, who left and who still needs to decide?"
+    ]
+  },
+  {
+    "file": "07-ai-pilot.xlsx",
+    "lessons": [
+      "34",
+      "07",
+      "23",
+      "33"
+    ],
+    "zh": [
+      "AI 项目投入产出",
+      "算上检查、改稿和重做，省了多长时间？实际少付了多少钱？"
+    ],
+    "en": [
+      "AI pilot returns",
+      "How much time did the pilot save after rework? How much cash did it save?"
+    ]
+  },
+  {
+    "file": "08-staffing.xlsx",
+    "lessons": [
+      "10",
+      "06",
+      "29",
+      "32"
+    ],
+    "zh": [
+      "人员编制测算",
+      "扣掉带教时间，新人入职第一个月能多交几单？"
+    ],
+    "en": [
+      "Staffing",
+      "After allowing for coaching, how many extra jobs can the team finish in month one?"
+    ]
+  },
+  {
+    "file": "09-hundred-days.xlsx",
+    "lessons": [
+      "36",
+      "30",
+      "31"
+    ],
+    "zh": [
+      "百日经营计划",
+      "时间和现金够吗？写清第几天由谁核对什么，再决定要不要继续。"
+    ],
+    "en": [
+      "100-day plan",
+      "Do you have enough time and cash? Decide who will check what, and when."
+    ]
+  }
+]
