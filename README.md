@@ -1,8 +1,18 @@
 # Open Business School
 
+**Repository: [`ai-business-decisions`](https://github.com/AdamAIliu/ai-business-decisions)**
+
+[![GitHub stars](https://img.shields.io/github/stars/AdamAIliu/ai-business-decisions?style=flat&logo=github&label=Stars)](https://github.com/AdamAIliu/ai-business-decisions/stargazers)
+[![Code license: MIT](https://img.shields.io/badge/code-MIT-2ea44f)](LICENSE)
+[![Content license: CC BY 4.0](https://img.shields.io/badge/course%20%26%20workbooks-CC%20BY%204.0-2ea44f)](LICENSE-CONTENT.md)
+[![Bilingual: English / 中文](https://img.shields.io/badge/bilingual-English%20%2F%20%E4%B8%AD%E6%96%87-1f6feb)](README.zh-CN.md)
+[![Live demo](https://img.shields.io/badge/live%20demo-try%20the%20pricing%20case-1f6feb)](https://adamailiu.github.io/ai-business-decisions/#en/pricing)
+
 **36 free business cases and 9 editable spreadsheets** for founders and managers. Price an AI service, spot a cash shortfall or decide when to hire. Available in English and Chinese. No sign-up required. Got a card? [Find your case number](https://adamailiu.github.io/ai-business-decisions/#en/rounds).
 
-[**Try the two-minute pricing case**](https://adamailiu.github.io/ai-business-decisions/#en/pricing) · [Download the offline course](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip) · [9 spreadsheets](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-tools.zip) · [All 36 cases](en/guide/syllabus.md) · [简体中文](README.zh-CN.md)
+[**Try the two-minute pricing case**](https://adamailiu.github.io/ai-business-decisions/#en/pricing) · [Download the offline course](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip) · [9 spreadsheets](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-tools.zip) · [All 36 cases](en/guide/syllabus.md) · [简体中文](README.zh-CN.md) · [★ Star this repo](https://github.com/AdamAIliu/ai-business-decisions)
+
+If these cases or spreadsheets save you time, consider starring the repo so you can find them again.
 
 [![Who pays for take 241? A museum has CNY 4,800 for 60 audio tracks.](assets/en.png)](https://adamailiu.github.io/ai-business-decisions/#en/pricing)
 
@@ -81,6 +91,22 @@ Allow **35–50 minutes per full case**. Short on time? Start with the single de
 
 **Taking the full course?** Start with the [study guide](en/guide/start.md). For nine weeks, work through four cases a week and bring your [worksheet](en/practice/workbook.md) to a team meeting. Check your reasoning with the [quizzes](en/practice/self-check.md) and [field guide](en/guide/methods.md). Run a bakery for the [midterm](en/practice/midterm.md) and a laundry for the [final](en/practice/exam.md).
 
+## The 9 editable spreadsheets
+
+Each workbook opens on the English tab, with a 中文 tab beside it. The two tabs calculate independently. [Notes on all nine](tools/README.md) · [Download all nine (.zip)](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-tools.zip)
+
+| # | Spreadsheet | Decision it helps with | File |
+|---|---|---|---|
+| 01 | AI pricing | Who pays for take 241? Compare a fee per take with a fee per approved track. | [XLSX](tools/01-ai-pricing.xlsx?raw=true) |
+| 02 | Unit economics | Will you run out of hours before you break even? | [XLSX](tools/02-unit-economics.xlsx?raw=true) |
+| 03 | Market sizing | How many shops can you serve each month? Add up the fees you can earn this year. | [XLSX](tools/03-market-size.xlsx?raw=true) |
+| 04 | Sales funnel | How many buyers, trials and weeks do you need to hit your sales target? | [XLSX](tools/04-sales-funnel.xlsx?raw=true) |
+| 05 | Cash calendar | A payment slips into May. When will you first run short of cash, and by how much? | [XLSX](tools/05-cash-calendar.xlsx?raw=true) |
+| 06 | Renewals | Of the buyers up for renewal, who signed, who left and who still needs to decide? | [XLSX](tools/06-renewals.xlsx?raw=true) |
+| 07 | AI pilot returns | How much time did the pilot save after rework? How much cash did it save? | [XLSX](tools/07-ai-pilot.xlsx?raw=true) |
+| 08 | Staffing | After allowing for coaching, how many extra jobs can the team finish in month one? | [XLSX](tools/08-staffing.xlsx?raw=true) |
+| 09 | 100-day plan | Do you have enough time and cash? Decide who will check what, and when. | [XLSX](tools/09-hundred-days.xlsx?raw=true) |
+
 ## Downloads and teaching materials
 
 - **Study offline.** [Reader ZIP](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip) · Both languages, interactive exercises, spreadsheets and participant sheets. Select **Pick a path** to follow a short sequence.
@@ -91,5 +117,7 @@ Allow **35–50 minutes per full case**. Short on time? Start with the single de
 **Coming back?** Open the same reader in the same browser. Progress stays on your device if local storage is available. To move your work, use **Back up progress** in Notes and restore the JSON on your other device. A Markdown note is for reading. Importing a backup replaces your current work.
 
 [Propose a different answer](CONTRIBUTING.md) in English or Chinese. Change one assumption, show the math and tell us what you’d say to the client. All cases and figures are fictional. Use only fictional material in contributions and optional AI exercises.
+
+If these cases or spreadsheets save you time, consider starring the repo.
 
 [Course and workbooks · CC BY 4.0](LICENSE-CONTENT.md) · [Reader and build code · MIT](LICENSE).

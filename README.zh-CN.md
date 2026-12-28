@@ -1,8 +1,18 @@
 # 开源商学院
 
+**仓库名：[`ai-business-decisions`](https://github.com/AdamAIliu/ai-business-decisions)**
+
+[![GitHub stars](https://img.shields.io/github/stars/AdamAIliu/ai-business-decisions?style=flat&logo=github&label=Stars)](https://github.com/AdamAIliu/ai-business-decisions/stargazers)
+[![代码协议：MIT](https://img.shields.io/badge/code-MIT-2ea44f)](LICENSE)
+[![内容协议：CC BY 4.0](https://img.shields.io/badge/course%20%26%20workbooks-CC%20BY%204.0-2ea44f)](LICENSE-CONTENT.md)
+[![中英双语](https://img.shields.io/badge/bilingual-English%20%2F%20%E4%B8%AD%E6%96%87-1f6feb)](README.md)
+[![在线试算](https://img.shields.io/badge/live%20demo-try%20the%20pricing%20case-1f6feb)](https://adamailiu.github.io/ai-business-decisions/#zh/pricing)
+
 **36 堂免费案例课，9 张可编辑的经营表。** 给 AI 服务报价、找出现金缺口、判断什么时候该招人。适合创业者和管理者，中英双语，无需注册。 收到题图？[按题号找题](https://adamailiu.github.io/ai-business-decisions/#zh/rounds)。
 
-[**在线试算两分钟**](https://adamailiu.github.io/ai-business-decisions/#zh/pricing) · [下载离线课程](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip) · [9 张经营表](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-tools.zip) · [36 课目录](zh/guide/syllabus.md) · [English](README.md)
+[**在线试算两分钟**](https://adamailiu.github.io/ai-business-decisions/#zh/pricing) · [下载离线课程](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip) · [9 张经营表](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-tools.zip) · [36 课目录](zh/guide/syllabus.md) · [English](README.md) · [★ 给仓库点个 Star](https://github.com/AdamAIliu/ai-business-decisions)
+
+如果这些案例或经营表帮你省了时间，欢迎点 Star，下次也方便找回。
 
 [![第 241 次合成，谁买单？展馆用 4,800 元买 60 条语音导览。](assets/zh.png)](https://adamailiu.github.io/ai-business-decisions/#zh/pricing)
 
@@ -81,6 +91,22 @@
 
 **想系统学完？** 从[导读](zh/guide/start.md)开始。每周四课，带上[作业纸](zh/practice/workbook.md)开一次经营会，九周学完。可以随时查[自测题](zh/practice/self-check.md)和[方法速查](zh/guide/methods.md)。学完第 12 课去烘焙店做[期中练习](zh/practice/midterm.md)，最后到洗衣店做[毕业考](zh/practice/exam.md)。
 
+## 9 张可编辑的经营表
+
+每张表默认打开英文页，旁边有“中文”页，两页独立计算。[9 张表的使用说明](tools/README.md) · [打包下载 9 张表（.zip）](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/business-tools.zip)
+
+| # | 经营表 | 帮你算清的决定 | 文件 |
+|---|---|---|---|
+| 01 | AI 产品定价 | 第 241 次合成，谁买单？同一份订单，按次数和按验收成品各报一次价。 | [XLSX](tools/01-ai-pricing.xlsx?raw=true) |
+| 02 | 商业模式盈利测算 | 订单增加时，先碰到盈亏平衡点，还是先用完工时？ | [XLSX](tools/02-unit-economics.xlsx?raw=true) |
+| 03 | 市场规模估算 | 每月能服务多少家门店？算算今年总共能挣多少服务费。 | [XLSX](tools/03-market-size.xlsx?raw=true) |
+| 04 | 销售漏斗反推 | 从签约额反推每一轮需要多少人、多少次试做和几周时间。 | [XLSX](tools/04-sales-funnel.xlsx?raw=true) |
+| 05 | 现金流模拟 | 把进度款推迟到下月，哪天第一次缺钱？差多少？ | [XLSX](tools/05-cash-calendar.xlsx?raw=true) |
+| 06 | 客户续约分析 | 这批到期客户里，谁续了、谁没续、谁还没决定？ | [XLSX](tools/06-renewals.xlsx?raw=true) |
+| 07 | AI 项目投入产出 | 算上检查、改稿和重做，省了多长时间？实际少付了多少钱？ | [XLSX](tools/07-ai-pilot.xlsx?raw=true) |
+| 08 | 人员编制测算 | 扣掉带教时间，新人入职第一个月能多交几单？ | [XLSX](tools/08-staffing.xlsx?raw=true) |
+| 09 | 百日经营计划 | 时间和现金够吗？写清第几天由谁核对什么，再决定要不要继续。 | [XLSX](tools/09-hundred-days.xlsx?raw=true) |
+
 ## 把课程带走
 
 - **想离线练习。** [下载互动课](https://github.com/AdamAIliu/ai-business-decisions/releases/latest/download/reader.zip)，解压后打开 `index.html`。内含双语课程、互动试算、工作簿和学员讲义。点“按问题选课”可以连续学一个专题。
@@ -91,5 +117,7 @@
 **下次继续学。** 在同一个浏览器里打开同一份互动课。浏览器允许时，进度保存在本机。换设备前用“手记”里的“备份进度”导出 JSON，再去另一台设备恢复。Markdown 适合阅读，恢复进度要用 JSON。导入会替换当前记录。
 
 欢迎用中文或英文[贡献一道变式](CONTRIBUTING.md)。改一个条件，附上算式和你会怎么回客户。所有案例和数字均为虚构。投稿和选做的 AI 陪练都只用虚构材料。
+
+如果这些案例或经营表帮你省了时间，欢迎点 Star 保存这个仓库。
 
 [教材及工作簿采用 CC BY 4.0](LICENSE-CONTENT.md)，[阅读器与构建代码采用 MIT](LICENSE)。
