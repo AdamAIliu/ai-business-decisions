@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adamailiu.github.io/ai-business-decisions/sitemap.xml
